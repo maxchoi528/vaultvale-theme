@@ -47,5 +47,6 @@ Pair this theme with the **[VaultVale Obsidian Plugin](https://community.obsidia
 
 - Live Playable Web Sandbox (No Install Needed): [https://vaultvale.pages.dev/](https://vaultvale.pages.dev/)
 - Optional Pro Upgrade: [VaultVale Pro on Gumroad](https://yujun57.gumroad.com/l/vaultvale-pro-lifetime)
+- Optional Support: [Buy Max a coffee on Ko-fi](https://ko-fi.com/hearthcraft)
 
 [MIT License](LICENSE)
