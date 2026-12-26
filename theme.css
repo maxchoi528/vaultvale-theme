@@ -16,6 +16,9 @@ body {
   --tab-radius-active: 2px;
   --file-line-width: 44rem;
   --line-height-normal: 1.65;
+  --font-text-theme: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "Maple Mono NF CN", "SFMono-Regular", Menlo, Consolas, monospace;
   --h1-size: 1.8em;
   --h2-size: 1.42em;
   --h3-size: 1.18em;
@@ -41,7 +44,9 @@ body {
 
   --text-normal: #291b12;
   --text-muted: #694c38;
-  --text-faint: #8c6e58;
+  --text-faint: #7b5f4a;
+  --text-accent: #2c5e31;
+  --text-accent-hover: #1f4623;
   --text-on-accent: #fbf6ec;
   --text-on-accent-inverted: #291b12;
   --text-selection: rgba(61, 111, 54, 0.22);
@@ -102,30 +107,32 @@ body {
   --background-modifier-cover: rgba(9, 13, 20, 0.68);
 
   --text-normal: #eee4d2;
-  --text-muted: #9eb0c7;
-  --text-faint: #6c7f99;
+  --text-muted: #a6b7cd;
+  --text-faint: #7d91ad;
+  --text-accent: #7cc0d8;
+  --text-accent-hover: #a2d5e6;
   --text-on-accent: #0c1420;
   --text-on-accent-inverted: #eee4d2;
   --text-selection: rgba(56, 189, 248, 0.25);
 
   --interactive-normal: #1e293b;
   --interactive-hover: #26354d;
-  --interactive-accent: #38bdf8;
-  --interactive-accent-hsl: 199, 93%, 60%;
-  --interactive-accent-hover: #7dd3fc;
+  --interactive-accent: #5ba9c7;
+  --interactive-accent-hsl: 196, 48%, 57%;
+  --interactive-accent-hover: #83c4dc;
 
-  --h1-color: #f7efe0;
-  --h2-color: #f5c76b;
-  --h3-color: #7dd3fc;
-  --h4-color: #6ee7b7;
-  --link-color: #56ccf2;
-  --link-color-hover: #93e2fa;
-  --link-external-color: #f59e0b;
-  --link-external-color-hover: #fbbf24;
+  --h1-color: #f4ece0;
+  --h2-color: #e9c173;
+  --h3-color: #8cc4d8;
+  --h4-color: #7cc4a0;
+  --link-color: #7cc0d8;
+  --link-color-hover: #a2d5e6;
+  --link-external-color: #e2a94c;
+  --link-external-color-hover: #efc070;
 
-  --tag-color: #7dd3fc;
-  --tag-background: #182a3f;
-  --tag-border-color: #325980;
+  --tag-color: #93cde0;
+  --tag-background: #1a2c3e;
+  --tag-border-color: #345675;
   --tag-border-width: 1px;
 
   --code-background: #0f1520;
@@ -225,8 +232,14 @@ a.tag,
 }
 
 .markdown-rendered th {
+  padding: 6px 12px;
   background: var(--table-header-background);
   border-bottom: 2px solid var(--background-modifier-border-hover);
+}
+
+.markdown-rendered td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
 }
 
 .markdown-rendered tr:nth-child(even) td {
@@ -254,6 +267,36 @@ a.tag,
   background-size: 10px 10px;
 }
 
+/* Calm Optical Typography & Clean Links */
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3 {
+  text-wrap: balance;
+}
+
+.markdown-rendered p {
+  text-wrap: pretty;
+}
+
+.markdown-rendered a.internal-link {
+  color: var(--link-color);
+  text-decoration: none;
+  border-bottom: 1.5px solid color-mix(in srgb, var(--link-color) 55%, transparent);
+}
+
+.markdown-rendered a.internal-link:hover {
+  color: var(--link-color-hover);
+  border-bottom-color: var(--link-color-hover);
+}
+
+/* Complete Workspace Chrome */
+.workspace-ribbon,
+.status-bar {
+  background: var(--background-secondary);
+  border-color: var(--background-modifier-border);
+  font-variant-numeric: tabular-nums;
+}
+
 /* Active Sidebar & Tab Pixel Accent Bar */
 .nav-file-title.is-active,
 .workspace-tab-header.is-active {
@@ -264,4 +307,17 @@ a.tag,
 button.mod-cta {
   border-radius: 0;
   box-shadow: 2px 2px 0 var(--vv-pixel-shadow);
+}
+
+/* Accessibility & Reduced Motion */
+:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms;
+    transition-duration: 0.01ms;
+  }
 }

@@ -1,16 +1,18 @@
 # VaultVale Hearthwood — 16-Bit Pixel Timber & Subterranean Slate Theme for Obsidian
 
-![VaultVale Hearthwood Theme Showcase](https://raw.githubusercontent.com/maxchoi528/vaultvale-theme/main/docs/hearthwood-showcase.png)
+![VaultVale Hearthwood Light and Dark Workspace](screenshot.png)
+
+![VaultVale Hearthwood Typography and Accessibility Showcase](docs/hearthwood-showcase.png)
 
 > **Love this look? Add the free companion plugin:** **[Install VaultVale (Living Pixel Homestead & Clickable Vault Cavern)](https://community.obsidian.md/plugins/vaultvale)** — turns your daily notes, tasks, and folder backlinks into an interactive pixel world right beside your notes. **[Try the live browser sandbox →](https://vaultvale.pages.dev/)**
 
-A high-contrast, cozy **16-bit pixel timber & subterranean crystal slate** theme crafted by **HearthCraft Lab** for calm, distraction-free writing — designed to pair seamlessly with the **[VaultVale Community Plugin](https://community.obsidian.md/plugins/vaultvale)**.
+A high-contrast, cozy **16-bit pixel timber and subterranean slate** theme crafted by **HearthCraft Lab** for calm, distraction-free writing — designed to pair cleanly with the **[VaultVale Community Plugin](https://community.obsidian.md/plugins/vaultvale)**.
 
 ![VaultVale Plugin Paired with Hearthwood](https://raw.githubusercontent.com/maxchoi528/vaultvale-obsidian/main/docs/hero-obsidian-workspace.png)
 
 - **Light Mode (Hearthwood Parchment)**: Crisp cedar ink (`#291b12`) on sunlit parchment (`#f6efe2`), stepped pixel oak bevel cards, green RPG inventory `#tag` badges, pixel hearth-lantern H1 icons, clover-sprout H2 markers, and pixel task checkboxes.
 - **Dark Mode (Subterranean Cavern Slate)**: Warm ivory text (`#eee4d2`) on calm deep slate (`#161e2b`), amber lantern H1 emblems, cyan crystal cluster H2 icons, amber torch borders, and crisp bevel data tables.
-- **Zero External Assets**: Pure CSS variables and inline crisp-edge SVG pixel motifs, tabular numerals in tables, zero remote font requests, and readable measure (`44rem`) for long writing sessions.
+- **Zero External Assets & Accessibility**: Pure CSS variables and inline crisp-edge SVG pixel motifs, tabular numerals in tables, `:focus-visible` keyboard outlines, `prefers-reduced-motion`, CJK fallback font stacks, `text-wrap: balance`, and readable measure (`44rem`).
 
 ## Installation
 
